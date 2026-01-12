@@ -35,7 +35,7 @@ struct SPACETIMEDBRUNTIME_API FUInt128 : public FBuiltIn_Added {
 
 	GENERATED_BODY()
 	
-	UPROPERTY(BlueprintReadWrite)
+	UPROPERTY(BlueprintReadWrite, Category = "SpacetimeDB")
 	FString Value;
 
 };
@@ -47,7 +47,7 @@ struct SPACETIMEDBRUNTIME_API FUInt256 : public FBuiltIn_Added {
 
 	GENERATED_BODY()
 	
-	UPROPERTY(BlueprintReadWrite)
+	UPROPERTY(BlueprintReadWrite, Category = "SpacetimeDB")
 	FString Value;
 
 };
@@ -59,7 +59,7 @@ struct SPACETIMEDBRUNTIME_API FInt256 : public FSpacetimeProduct {
 
 	GENERATED_BODY()
 
-	UPROPERTY(BlueprintReadWrite)
+	UPROPERTY(BlueprintReadWrite, Category = "SpacetimeDB")
 	FString Value;
 
 };

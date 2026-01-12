@@ -203,7 +203,7 @@ namespace SpacetimeDB
 		if (SpacetimeDB::IsBuiltIn(AlgebraicKind))
 		{
 			if (AlgebraicKind == SpacetimeDB::EType::Array
-			  | AlgebraicKind == SpacetimeDB::EType::Map)
+			  || AlgebraicKind == SpacetimeDB::EType::Map)
 			{
 				OutSource += "    // Unimplemented serialization of Map and Array Spacetime Builtin types.";
 				OutSource += "    UE_LOG(LogTemp, Error, Skipping serialization of '" + Name + "'; "

@@ -159,7 +159,7 @@ void SpacetimeDB::FSerializationCodegen::EmitFunctionCall(
 	if (IsBuiltIn(AlgebraicKind))
 	{
 		if (AlgebraicKind == EType::Array
-		  | AlgebraicKind == EType::Map)
+		  || AlgebraicKind == EType::Map)
 		{
 			OutSource += "    // Unimplemented serialization of Map and Array Spacetime Builtin types.";
 			OutSource += "    UE_LOG(LogTemp, Error, Skipping codegen of '" + TypeString + "' function call; "

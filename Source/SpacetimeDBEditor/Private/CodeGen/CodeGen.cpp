@@ -358,16 +358,16 @@ namespace SpacetimeDB
 
         for (const auto & [
             Origin,
-            Name,
+            InName,
             Type,
             OriginalName,
             DefaultValue,
-            Comment]
+            InComment]
             : Attributes)
         {
-            if (Comment.IsSet())
+            if (InComment.IsSet())
             {
-                OutHeaderCode += TabString + "/* " + Comment.GetValue() + TEXT(" */\n");
+                OutHeaderCode += TabString + "/* " + InComment.GetValue() + TEXT(" */\n");
             }
             
             if (bIsReflected)

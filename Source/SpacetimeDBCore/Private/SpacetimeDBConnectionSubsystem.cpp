@@ -9,12 +9,12 @@
 
 void USpacetimeAsyncReducerBase::Setup(
 	UObject* WorldContext,
-	const FString& ReducerName,
-	const FString& PayloadJson)
+	const FString& InReducerName,
+	const FString& InPayloadJson)
 {
 	this->ContextObject = WorldContext;
-	this->ReducerName   = ReducerName;
-	this->PayloadJson   = PayloadJson;
+	this->ReducerName   = InReducerName;
+	this->PayloadJson   = InPayloadJson;
 }
 
 void USpacetimeAsyncReducerBase::Activate()

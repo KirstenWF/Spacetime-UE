@@ -401,9 +401,9 @@ bool RawModuleDefFromHttp(
 	OutRawModuleDef = UTF8_TO_TCHAR(Schema.Body.c_str());
 	
 	return true;
-	*/
 
 	UE_LOG(LogTemp, Error, TEXT("RawModuleDefFromHttp not implemented"))
 	
 	return false;
+	*/
 }
